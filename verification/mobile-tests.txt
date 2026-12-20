@@ -1,0 +1,34 @@
+
+> nemopulse@1.1.1 test
+> node --import tsx --test tests/*.test.ts tests/controls.cjs
+
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+✔ Home shortcuts, manual save and navigation (113.351392ms)
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+✔ Review statement rows, omit duplicate and clear filters (31.164054ms)
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+✔ 30 and 60 days, delay, repair, reserve and reset (27.716271ms)
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+✔ Draft cancellation, copy and close (8.428549ms)
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+✔ Coach questions, cap changes and goal changes (14.698073ms)
+✔ Create backup, copy and restore using device bridge (13.112941ms)
+✔ every start day across a leap year (258.014149ms)
+✔ stress scenario delays pay and adds a one-time bill (0.320191ms)
+✔ leak types and cap overshoot (1.037399ms)
+✔ capture amounts and English, Hinglish (1.870391ms)
+✔ statement credit, balance, duplicate and invalid dates (0.537828ms)
+✔ vault roundtrip, corrupt snapshot, malformed ledger (4.015646ms)
+✔ protected reserve and wait alternatives (0.933263ms)
+✔ month-end bills clamp to leap day and final transfer is capped (0.343497ms)
+✔ copilot reports actual totals and updates after an edit (8.212735ms)
+✔ spike compares latest against three prior charges without duplicates (0.333832ms)
+ℹ tests 16
+ℹ suites 0
+ℹ pass 16
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 470.448215

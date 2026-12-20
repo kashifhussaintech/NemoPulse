@@ -1,0 +1,17 @@
+Verifies
+Verified using v1 scheme (JAR signing): false
+Verified using v2 scheme (APK Signature Scheme v2): true
+Verified using v3 scheme (APK Signature Scheme v3): true
+Verified using v3.1 scheme (APK Signature Scheme v3.1): false
+Verified using v4 scheme (APK Signature Scheme v4): false
+Verified for SourceStamp: false
+Number of signers: 1
+Signer #1 certificate DN: CN=NemoPulse Android Preview
+Signer #1 certificate SHA-256 digest: ac09317b136a6135db81e0490269e936e02539c0b9fe269bcc3618a19285fd0a
+Signer #1 certificate SHA-1 digest: f89ca1086613059031445be715889d0cdd612c2b
+Signer #1 certificate MD5 digest: 89fe97e2d9344b6cab8ed9ab2bdb0aff
+Signer #1 key algorithm: RSA
+Signer #1 key size (bits): 3072
+Signer #1 public key SHA-256 digest: 1297c804d55de0f81aac55f8bf50122ddd54d1f9f6f764b75b736c914848625c
+Signer #1 public key SHA-1 digest: 379dad203ae900a10807d5f02af0279a379fe5ee
+Signer #1 public key MD5 digest: de407dfc9c88b933f963541fe51229f8

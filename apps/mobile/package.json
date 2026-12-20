@@ -1,0 +1,47 @@
+{
+  "name": "nemopulse",
+  "private": true,
+  "version": "1.1.1",
+  "main": "expo-router/entry",
+  "scripts": {
+    "start": "expo start",
+    "android": "expo run:android",
+    "check": "tsc --noEmit",
+    "test": "node --import tsx --test tests/*.test.ts tests/controls.cjs",
+    "bundle": "expo export --platform android"
+  },
+  "dependencies": {
+    "@expo/vector-icons": "^15.0.2",
+    "@react-native-async-storage/async-storage": "2.2.0",
+    "@types/node": "22",
+    "@types/react": "~19.2.10",
+    "base64-js": "^1.5.1",
+    "expo": "~55.0.32",
+    "expo-clipboard": "~55.0.17",
+    "expo-constants": "~55.0.17",
+    "expo-crypto": "~55.0.19",
+    "expo-document-picker": "~55.0.17",
+    "expo-file-system": "~55.0.26",
+    "expo-font": "~55.0.8",
+    "expo-image-picker": "~55.0.24",
+    "expo-linking": "~55.0.17",
+    "expo-notifications": "~55.0.27",
+    "expo-router": "~55.0.18",
+    "expo-secure-store": "~55.0.18",
+    "expo-status-bar": "~55.0.6",
+    "expo-system-ui": "~55.0.22",
+    "react": "19.2.0",
+    "react-dom": "19.2.0",
+    "react-native": "0.83.10",
+    "react-native-safe-area-context": "~5.6.2",
+    "react-native-screens": "~4.23.0",
+    "react-native-svg": "15.15.3",
+    "react-test-renderer": "19.2.0",
+    "tweetnacl": "^1.0.3",
+    "typescript": "~5.9.2"
+  },
+  "devDependencies": {
+    "prettier": "^3.10.3",
+    "tsx": "^4.23.16"
+  }
+}

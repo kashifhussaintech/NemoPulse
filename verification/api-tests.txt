@@ -1,0 +1,11 @@
+test_backup (test_api.TestAPI.test_backup) ... ok
+test_chat (test_api.TestAPI.test_chat) ... ok
+test_forecasts (test_api.TestAPI.test_forecasts) ... ok
+test_leaks (test_api.TestAPI.test_leaks) ... ok
+test_pdf (test_api.TestAPI.test_pdf) ... ok
+test_voice (test_api.TestAPI.test_voice) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.099s
+
+OK

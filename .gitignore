@@ -1,0 +1,9 @@
+__pycache__/
+.venv/
+*.sqlite*
+.env*
+*.log
+*.jks
+*.keystore
+signing.properties
+*.apk

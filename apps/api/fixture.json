@@ -1,0 +1,1663 @@
+{
+  "today": "2026-12-20",
+  "ledger": {
+    "version": 1,
+    "demo": true,
+    "currency": "INR",
+    "opening": -257600,
+    "income": 4800000,
+    "payday": 1,
+    "bills": [
+      {
+        "name": "Rent",
+        "amount": 1200000,
+        "day": 23
+      },
+      {
+        "name": "Laptop EMI",
+        "amount": 450000,
+        "day": 26
+      }
+    ],
+    "goal": {
+      "name": "Emergency fund",
+      "target": 7500000,
+      "saved": 2400000,
+      "contribution": 250000,
+      "day": 29
+    },
+    "caps": {
+      "Dining": 300000,
+      "Subscriptions": 75000,
+      "Travel": 250000,
+      "Groceries": 400000
+    },
+    "entries": [
+      {
+        "id": "demo-0",
+        "merchant": "Studio payroll",
+        "date": "2026-12-01",
+        "amount": 4800000,
+        "category": "Salary",
+        "kind": "income"
+      },
+      {
+        "id": "demo-1",
+        "merchant": "StreamBox",
+        "date": "2026-10-21",
+        "amount": 39900,
+        "category": "Subscriptions",
+        "kind": "expense"
+      },
+      {
+        "id": "demo-2",
+        "merchant": "CloudKeep",
+        "date": "2026-10-21",
+        "amount": 24900,
+        "category": "Subscriptions",
+        "kind": "expense"
+      },
+      {
+        "id": "demo-3",
+        "merchant": "StreamBox",
+        "date": "2026-11-20",
+        "amount": 39900,
+        "category": "Subscriptions",
+        "kind": "expense"
+      },
+      {
+        "id": "demo-4",
+        "merchant": "CloudKeep",
+        "date": "2026-11-20",
+        "amount": 24900,
+        "category": "Subscriptions",
+        "kind": "expense"
+      },
+      {
+        "id": "demo-5",
+        "merchant": "StreamBox",
+        "date": "2026-12-20",
+        "amount": 54900,
+        "category": "Subscriptions",
+        "kind": "expense"
+      },
+      {
+        "id": "demo-6",
+        "merchant": "CloudKeep",
+        "date": "2026-12-20",
+        "amount": 24900,
+        "category": "Subscriptions",
+        "kind": "expense"
+      },
+      {
+        "id": "demo-7",
+        "merchant": "Cafe 1",
+        "date": "2026-12-20",
+        "amount": 65000,
+        "category": "Dining",
+        "kind": "expense"
+      },
+      {
+        "id": "demo-8",
+        "merchant": "Cafe 2",
+        "date": "2026-12-19",
+        "amount": 52000,
+        "category": "Dining",
+        "kind": "expense"
+      },
+      {
+        "id": "demo-9",
+        "merchant": "Cafe 3",
+        "date": "2026-12-18",
+        "amount": 48000,
+        "category": "Dining",
+        "kind": "expense"
+      },
+      {
+        "id": "demo-10",
+        "merchant": "Cafe 4",
+        "date": "2026-12-17",
+        "amount": 74000,
+        "category": "Dining",
+        "kind": "expense"
+      },
+      {
+        "id": "demo-11",
+        "merchant": "Cafe 5",
+        "date": "2026-12-16",
+        "amount": 39000,
+        "category": "Dining",
+        "kind": "expense"
+      },
+      {
+        "id": "demo-12",
+        "merchant": "Metro card",
+        "date": "2026-12-20",
+        "amount": 21000,
+        "category": "Travel",
+        "kind": "expense"
+      },
+      {
+        "id": "demo-13",
+        "merchant": "Metro card",
+        "date": "2026-12-20",
+        "amount": 21000,
+        "category": "Travel",
+        "kind": "expense"
+      },
+      {
+        "id": "demo-14",
+        "merchant": "Fresh basket",
+        "date": "2026-12-19",
+        "amount": 235000,
+        "category": "Groceries",
+        "kind": "expense"
+      },
+      {
+        "id": "demo-15",
+        "merchant": "Auto ride",
+        "date": "2026-12-17",
+        "amount": 18000,
+        "category": "Travel",
+        "kind": "expense"
+      },
+      {
+        "id": "demo-16",
+        "merchant": "Flat rent",
+        "date": "2026-12-13",
+        "amount": 1200000,
+        "category": "Housing",
+        "kind": "expense"
+      },
+      {
+        "id": "demo-17",
+        "merchant": "Laptop instalment",
+        "date": "2026-12-15",
+        "amount": 450000,
+        "category": "EMI",
+        "kind": "expense"
+      }
+    ]
+  },
+  "notes": [
+    {
+      "text": "Spent 180 on chai and auto, split 300 with friends",
+      "rows": [
+        {
+          "merchant": "chai and auto",
+          "amount": 18000,
+          "category": "Dining",
+          "kind": "expense",
+          "date": "2026-12-20",
+          "confidence": 92
+        },
+        {
+          "merchant": "split with friends",
+          "amount": 30000,
+          "category": "Other",
+          "kind": "expense",
+          "date": "2026-12-20",
+          "confidence": 54
+        }
+      ]
+    },
+    {
+      "text": "salary 48k",
+      "rows": [
+        {
+          "merchant": "salary",
+          "amount": 4800000,
+          "category": "Salary",
+          "kind": "income",
+          "date": "2026-12-20",
+          "confidence": 92
+        }
+      ]
+    },
+    {
+      "text": "spent one hundred and eighty on tea",
+      "rows": [
+        {
+          "merchant": "tea",
+          "amount": 18000,
+          "category": "Dining",
+          "kind": "expense",
+          "date": "2026-12-20",
+          "confidence": 92
+        }
+      ]
+    },
+    {
+      "text": "aaj chai pe ₹180 kharch kiye",
+      "rows": [
+        {
+          "merchant": "chai",
+          "amount": 18000,
+          "category": "Dining",
+          "kind": "expense",
+          "date": "2026-12-20",
+          "confidence": 92
+        }
+      ]
+    }
+  ],
+  "signals": [
+    {
+      "type": "Duplicate",
+      "entry": {
+        "id": "demo-13",
+        "merchant": "Metro card",
+        "date": "2026-12-20",
+        "amount": 21000,
+        "category": "Travel",
+        "kind": "expense"
+      },
+      "previous": 21000,
+      "count": 2
+    },
+    {
+      "type": "Price hike",
+      "entry": {
+        "id": "demo-5",
+        "merchant": "StreamBox",
+        "date": "2026-12-20",
+        "amount": 54900,
+        "category": "Subscriptions",
+        "kind": "expense"
+      },
+      "previous": 39900,
+      "count": 3
+    },
+    {
+      "type": "Renewal",
+      "entry": {
+        "id": "demo-6",
+        "merchant": "CloudKeep",
+        "date": "2026-12-20",
+        "amount": 24900,
+        "category": "Subscriptions",
+        "kind": "expense"
+      },
+      "previous": 24900,
+      "count": 3
+    }
+  ],
+  "cases": [
+    {
+      "horizon": 30,
+      "delay": 0,
+      "reserve": 0,
+      "expected": {
+        "opening": 2110000,
+        "points": [
+          {
+            "date": "2026-12-20",
+            "balance": 1760000,
+            "income": 0,
+            "bills": 0,
+            "savings": 0
+          },
+          {
+            "date": "2026-12-21",
+            "balance": 1760000,
+            "income": 0,
+            "bills": 0,
+            "savings": 0
+          },
+          {
+            "date": "2026-12-22",
+            "balance": 1560000,
+            "income": 0,
+            "bills": 200000,
+            "savings": 0
+          },
+          {
+            "date": "2026-12-23",
+            "balance": 360000,
+            "income": 0,
+            "bills": 1200000,
+            "savings": 0
+          },
+          {
+            "date": "2026-12-24",
+            "balance": 360000,
+            "income": 0,
+            "bills": 0,
+            "savings": 0
+          },
+          {
+            "date": "2026-12-25",
+            "balance": 360000,
+            "income": 0,
+            "bills": 0,
+            "savings": 0
+          },
+          {
+            "date": "2026-12-26",
+            "balance": -90000,
+            "income": 0,
+            "bills": 450000,
+            "savings": 0
+          },
+          {
+            "date": "2026-12-27",
+            "balance": -90000,
+            "income": 0,
+            "bills": 0,
+            "savings": 0
+          },
+          {
+            "date": "2026-12-28",
+            "balance": -90000,
+            "income": 0,
+            "bills": 0,
+            "savings": 0
+          },
+          {
+            "date": "2026-12-29",
+            "balance": -340000,
+            "income": 0,
+            "bills": 0,
+            "savings": 250000
+          },
+          {
+            "date": "2026-12-30",
+            "balance": -340000,
+            "income": 0,
+            "bills": 0,
+            "savings": 0
+          },
+          {
+            "date": "2026-12-31",
+            "balance": -340000,
+            "income": 0,
+            "bills": 0,
+            "savings": 0
+          },
+          {
+            "date": "2027-01-01",
+            "balance": 4460000,
+            "income": 4800000,
+            "bills": 0,
+            "savings": 0
+          },
+          {
+            "date": "2027-01-02",
+            "balance": 4460000,
+            "income": 0,
+            "bills": 0,
+            "savings": 0
+          },
+          {
+            "date": "2027-01-03",
+            "balance": 4460000,
+            "income": 0,
+            "bills": 0,
+            "savings": 0
+          },
+          {
+            "date": "2027-01-04",
+            "balance": 4460000,
+            "income": 0,
+            "bills": 0,
+            "savings": 0
+          },
+          {
+            "date": "2027-01-05",
+            "balance": 4460000,
+            "income": 0,
+            "bills": 0,
+            "savings": 0
+          },
+          {
+            "date": "2027-01-06",
+            "balance": 4460000,
+            "income": 0,
+            "bills": 0,
+            "savings": 0
+          },
+          {
+            "date": "2027-01-07",
+            "balance": 4460000,
+            "income": 0,
+            "bills": 0,
+            "savings": 0
+          },
+          {
+            "date": "2027-01-08",
+            "balance": 4460000,
+            "income": 0,
+            "bills": 0,
+            "savings": 0
+          },
+          {
+            "date": "2027-01-09",
+            "balance": 4460000,
+            "income": 0,
+            "bills": 0,
+            "savings": 0
+          },
+          {
+            "date": "2027-01-10",
+            "balance": 4460000,
+            "income": 0,
+            "bills": 0,
+            "savings": 0
+          },
+          {
+            "date": "2027-01-11",
+            "balance": 4460000,
+            "income": 0,
+            "bills": 0,
+            "savings": 0
+          },
+          {
+            "date": "2027-01-12",
+            "balance": 4460000,
+            "income": 0,
+            "bills": 0,
+            "savings": 0
+          },
+          {
+            "date": "2027-01-13",
+            "balance": 4460000,
+            "income": 0,
+            "bills": 0,
+            "savings": 0
+          },
+          {
+            "date": "2027-01-14",
+            "balance": 4460000,
+            "income": 0,
+            "bills": 0,
+            "savings": 0
+          },
+          {
+            "date": "2027-01-15",
+            "balance": 4460000,
+            "income": 0,
+            "bills": 0,
+            "savings": 0
+          },
+          {
+            "date": "2027-01-16",
+            "balance": 4460000,
+            "income": 0,
+            "bills": 0,
+            "savings": 0
+          },
+          {
+            "date": "2027-01-17",
+            "balance": 4460000,
+            "income": 0,
+            "bills": 0,
+            "savings": 0
+          },
+          {
+            "date": "2027-01-18",
+            "balance": 4460000,
+            "income": 0,
+            "bills": 0,
+            "savings": 0
+          },
+          {
+            "date": "2027-01-19",
+            "balance": 4460000,
+            "income": 0,
+            "bills": 0,
+            "savings": 0
+          }
+        ],
+        "low": {
+          "date": "2026-12-29",
+          "balance": -340000,
+          "income": 0,
+          "bills": 0,
+          "savings": 250000
+        },
+        "shortfall": "2026-12-26",
+        "wait": 12,
+        "waitLow": 10000,
+        "limit": 10000,
+        "end": 4460000
+      }
+    },
+    {
+      "horizon": 30,
+      "delay": 7,
+      "reserve": 50000,
+      "expected": {
+        "opening": 2110000,
+        "points": [
+          {
+            "date": "2026-12-20",
+            "balance": 1760000,
+            "income": 0,
+            "bills": 0,
+            "savings": 0
+          },
+          {
+            "date": "2026-12-21",
+            "balance": 1760000,
+            "income": 0,
+            "bills": 0,
+            "savings": 0
+          },
+          {
+            "date": "2026-12-22",
+            "balance": 1560000,
+            "income": 0,
+            "bills": 200000,
+            "savings": 0
+          },
+          {
+            "date": "2026-12-23",
+            "balance": 360000,
+            "income": 0,
+            "bills": 1200000,
+            "savings": 0
+          },
+          {
+            "date": "2026-12-24",
+            "balance": 360000,
+            "income": 0,
+            "bills": 0,
+            "savings": 0
+          },
+          {
+            "date": "2026-12-25",
+            "balance": 360000,
+            "income": 0,
+            "bills": 0,
+            "savings": 0
+          },
+          {
+            "date": "2026-12-26",
+            "balance": -90000,
+            "income": 0,
+            "bills": 450000,
+            "savings": 0
+          },
+          {
+            "date": "2026-12-27",
+            "balance": -90000,
+            "income": 0,
+            "bills": 0,
+            "savings": 0
+          },
+          {
+            "date": "2026-12-28",
+            "balance": -90000,
+            "income": 0,
+            "bills": 0,
+            "savings": 0
+          },
+          {
+            "date": "2026-12-29",
+            "balance": -340000,
+            "income": 0,
+            "bills": 0,
+            "savings": 250000
+          },
+          {
+            "date": "2026-12-30",
+            "balance": -340000,
+            "income": 0,
+            "bills": 0,
+            "savings": 0
+          },
+          {
+            "date": "2026-12-31",
+            "balance": -340000,
+            "income": 0,
+            "bills": 0,
+            "savings": 0
+          },
+          {
+            "date": "2027-01-01",
+            "balance": -340000,
+            "income": 0,
+            "bills": 0,
+            "savings": 0
+          },
+          {
+            "date": "2027-01-02",
+            "balance": -340000,
+            "income": 0,
+            "bills": 0,
+            "savings": 0
+          },
+          {
+            "date": "2027-01-03",
+            "balance": -340000,
+            "income": 0,
+            "bills": 0,
+            "savings": 0
+          },
+          {
+            "date": "2027-01-04",
+            "balance": -340000,
+            "income": 0,
+            "bills": 0,
+            "savings": 0
+          },
+          {
+            "date": "2027-01-05",
+            "balance": -340000,
+            "income": 0,
+            "bills": 0,
+            "savings": 0
+          },
+          {
+            "date": "2027-01-06",
+            "balance": -340000,
+            "income": 0,
+            "bills": 0,
+            "savings": 0
+          },
+          {
+            "date": "2027-01-07",
+            "balance": -340000,
+            "income": 0,
+            "bills": 0,
+            "savings": 0
+          },
+          {
+            "date": "2027-01-08",
+            "balance": 4460000,
+            "income": 4800000,
+            "bills": 0,
+            "savings": 0
+          },
+          {
+            "date": "2027-01-09",
+            "balance": 4460000,
+            "income": 0,
+            "bills": 0,
+            "savings": 0
+          },
+          {
+            "date": "2027-01-10",
+            "balance": 4460000,
+            "income": 0,
+            "bills": 0,
+            "savings": 0
+          },
+          {
+            "date": "2027-01-11",
+            "balance": 4460000,
+            "income": 0,
+            "bills": 0,
+            "savings": 0
+          },
+          {
+            "date": "2027-01-12",
+            "balance": 4460000,
+            "income": 0,
+            "bills": 0,
+            "savings": 0
+          },
+          {
+            "date": "2027-01-13",
+            "balance": 4460000,
+            "income": 0,
+            "bills": 0,
+            "savings": 0
+          },
+          {
+            "date": "2027-01-14",
+            "balance": 4460000,
+            "income": 0,
+            "bills": 0,
+            "savings": 0
+          },
+          {
+            "date": "2027-01-15",
+            "balance": 4460000,
+            "income": 0,
+            "bills": 0,
+            "savings": 0
+          },
+          {
+            "date": "2027-01-16",
+            "balance": 4460000,
+            "income": 0,
+            "bills": 0,
+            "savings": 0
+          },
+          {
+            "date": "2027-01-17",
+            "balance": 4460000,
+            "income": 0,
+            "bills": 0,
+            "savings": 0
+          },
+          {
+            "date": "2027-01-18",
+            "balance": 4460000,
+            "income": 0,
+            "bills": 0,
+            "savings": 0
+          },
+          {
+            "date": "2027-01-19",
+            "balance": 4460000,
+            "income": 0,
+            "bills": 0,
+            "savings": 0
+          }
+        ],
+        "low": {
+          "date": "2026-12-29",
+          "balance": -340000,
+          "income": 0,
+          "bills": 0,
+          "savings": 250000
+        },
+        "shortfall": "2026-12-26",
+        "wait": -1,
+        "waitLow": null,
+        "limit": 0,
+        "end": 4460000
+      }
+    },
+    {
+      "horizon": 60,
+      "delay": 0,
+      "reserve": 0,
+      "expected": {
+        "opening": 2110000,
+        "points": [
+          {
+            "date": "2026-12-20",
+            "balance": 1760000,
+            "income": 0,
+            "bills": 0,
+            "savings": 0
+          },
+          {
+            "date": "2026-12-21",
+            "balance": 1760000,
+            "income": 0,
+            "bills": 0,
+            "savings": 0
+          },
+          {
+            "date": "2026-12-22",
+            "balance": 1560000,
+            "income": 0,
+            "bills": 200000,
+            "savings": 0
+          },
+          {
+            "date": "2026-12-23",
+            "balance": 360000,
+            "income": 0,
+            "bills": 1200000,
+            "savings": 0
+          },
+          {
+            "date": "2026-12-24",
+            "balance": 360000,
+            "income": 0,
+            "bills": 0,
+            "savings": 0
+          },
+          {
+            "date": "2026-12-25",
+            "balance": 360000,
+            "income": 0,
+            "bills": 0,
+            "savings": 0
+          },
+          {
+            "date": "2026-12-26",
+            "balance": -90000,
+            "income": 0,
+            "bills": 450000,
+            "savings": 0
+          },
+          {
+            "date": "2026-12-27",
+            "balance": -90000,
+            "income": 0,
+            "bills": 0,
+            "savings": 0
+          },
+          {
+            "date": "2026-12-28",
+            "balance": -90000,
+            "income": 0,
+            "bills": 0,
+            "savings": 0
+          },
+          {
+            "date": "2026-12-29",
+            "balance": -340000,
+            "income": 0,
+            "bills": 0,
+            "savings": 250000
+          },
+          {
+            "date": "2026-12-30",
+            "balance": -340000,
+            "income": 0,
+            "bills": 0,
+            "savings": 0
+          },
+          {
+            "date": "2026-12-31",
+            "balance": -340000,
+            "income": 0,
+            "bills": 0,
+            "savings": 0
+          },
+          {
+            "date": "2027-01-01",
+            "balance": 4460000,
+            "income": 4800000,
+            "bills": 0,
+            "savings": 0
+          },
+          {
+            "date": "2027-01-02",
+            "balance": 4460000,
+            "income": 0,
+            "bills": 0,
+            "savings": 0
+          },
+          {
+            "date": "2027-01-03",
+            "balance": 4460000,
+            "income": 0,
+            "bills": 0,
+            "savings": 0
+          },
+          {
+            "date": "2027-01-04",
+            "balance": 4460000,
+            "income": 0,
+            "bills": 0,
+            "savings": 0
+          },
+          {
+            "date": "2027-01-05",
+            "balance": 4460000,
+            "income": 0,
+            "bills": 0,
+            "savings": 0
+          },
+          {
+            "date": "2027-01-06",
+            "balance": 4460000,
+            "income": 0,
+            "bills": 0,
+            "savings": 0
+          },
+          {
+            "date": "2027-01-07",
+            "balance": 4460000,
+            "income": 0,
+            "bills": 0,
+            "savings": 0
+          },
+          {
+            "date": "2027-01-08",
+            "balance": 4460000,
+            "income": 0,
+            "bills": 0,
+            "savings": 0
+          },
+          {
+            "date": "2027-01-09",
+            "balance": 4460000,
+            "income": 0,
+            "bills": 0,
+            "savings": 0
+          },
+          {
+            "date": "2027-01-10",
+            "balance": 4460000,
+            "income": 0,
+            "bills": 0,
+            "savings": 0
+          },
+          {
+            "date": "2027-01-11",
+            "balance": 4460000,
+            "income": 0,
+            "bills": 0,
+            "savings": 0
+          },
+          {
+            "date": "2027-01-12",
+            "balance": 4460000,
+            "income": 0,
+            "bills": 0,
+            "savings": 0
+          },
+          {
+            "date": "2027-01-13",
+            "balance": 4460000,
+            "income": 0,
+            "bills": 0,
+            "savings": 0
+          },
+          {
+            "date": "2027-01-14",
+            "balance": 4460000,
+            "income": 0,
+            "bills": 0,
+            "savings": 0
+          },
+          {
+            "date": "2027-01-15",
+            "balance": 4460000,
+            "income": 0,
+            "bills": 0,
+            "savings": 0
+          },
+          {
+            "date": "2027-01-16",
+            "balance": 4460000,
+            "income": 0,
+            "bills": 0,
+            "savings": 0
+          },
+          {
+            "date": "2027-01-17",
+            "balance": 4460000,
+            "income": 0,
+            "bills": 0,
+            "savings": 0
+          },
+          {
+            "date": "2027-01-18",
+            "balance": 4460000,
+            "income": 0,
+            "bills": 0,
+            "savings": 0
+          },
+          {
+            "date": "2027-01-19",
+            "balance": 4460000,
+            "income": 0,
+            "bills": 0,
+            "savings": 0
+          },
+          {
+            "date": "2027-01-20",
+            "balance": 4460000,
+            "income": 0,
+            "bills": 0,
+            "savings": 0
+          },
+          {
+            "date": "2027-01-21",
+            "balance": 4460000,
+            "income": 0,
+            "bills": 0,
+            "savings": 0
+          },
+          {
+            "date": "2027-01-22",
+            "balance": 4460000,
+            "income": 0,
+            "bills": 0,
+            "savings": 0
+          },
+          {
+            "date": "2027-01-23",
+            "balance": 3260000,
+            "income": 0,
+            "bills": 1200000,
+            "savings": 0
+          },
+          {
+            "date": "2027-01-24",
+            "balance": 3260000,
+            "income": 0,
+            "bills": 0,
+            "savings": 0
+          },
+          {
+            "date": "2027-01-25",
+            "balance": 3260000,
+            "income": 0,
+            "bills": 0,
+            "savings": 0
+          },
+          {
+            "date": "2027-01-26",
+            "balance": 2810000,
+            "income": 0,
+            "bills": 450000,
+            "savings": 0
+          },
+          {
+            "date": "2027-01-27",
+            "balance": 2810000,
+            "income": 0,
+            "bills": 0,
+            "savings": 0
+          },
+          {
+            "date": "2027-01-28",
+            "balance": 2810000,
+            "income": 0,
+            "bills": 0,
+            "savings": 0
+          },
+          {
+            "date": "2027-01-29",
+            "balance": 2560000,
+            "income": 0,
+            "bills": 0,
+            "savings": 250000
+          },
+          {
+            "date": "2027-01-30",
+            "balance": 2560000,
+            "income": 0,
+            "bills": 0,
+            "savings": 0
+          },
+          {
+            "date": "2027-01-31",
+            "balance": 2560000,
+            "income": 0,
+            "bills": 0,
+            "savings": 0
+          },
+          {
+            "date": "2027-02-01",
+            "balance": 7360000,
+            "income": 4800000,
+            "bills": 0,
+            "savings": 0
+          },
+          {
+            "date": "2027-02-02",
+            "balance": 7360000,
+            "income": 0,
+            "bills": 0,
+            "savings": 0
+          },
+          {
+            "date": "2027-02-03",
+            "balance": 7360000,
+            "income": 0,
+            "bills": 0,
+            "savings": 0
+          },
+          {
+            "date": "2027-02-04",
+            "balance": 7360000,
+            "income": 0,
+            "bills": 0,
+            "savings": 0
+          },
+          {
+            "date": "2027-02-05",
+            "balance": 7360000,
+            "income": 0,
+            "bills": 0,
+            "savings": 0
+          },
+          {
+            "date": "2027-02-06",
+            "balance": 7360000,
+            "income": 0,
+            "bills": 0,
+            "savings": 0
+          },
+          {
+            "date": "2027-02-07",
+            "balance": 7360000,
+            "income": 0,
+            "bills": 0,
+            "savings": 0
+          },
+          {
+            "date": "2027-02-08",
+            "balance": 7360000,
+            "income": 0,
+            "bills": 0,
+            "savings": 0
+          },
+          {
+            "date": "2027-02-09",
+            "balance": 7360000,
+            "income": 0,
+            "bills": 0,
+            "savings": 0
+          },
+          {
+            "date": "2027-02-10",
+            "balance": 7360000,
+            "income": 0,
+            "bills": 0,
+            "savings": 0
+          },
+          {
+            "date": "2027-02-11",
+            "balance": 7360000,
+            "income": 0,
+            "bills": 0,
+            "savings": 0
+          },
+          {
+            "date": "2027-02-12",
+            "balance": 7360000,
+            "income": 0,
+            "bills": 0,
+            "savings": 0
+          },
+          {
+            "date": "2027-02-13",
+            "balance": 7360000,
+            "income": 0,
+            "bills": 0,
+            "savings": 0
+          },
+          {
+            "date": "2027-02-14",
+            "balance": 7360000,
+            "income": 0,
+            "bills": 0,
+            "savings": 0
+          },
+          {
+            "date": "2027-02-15",
+            "balance": 7360000,
+            "income": 0,
+            "bills": 0,
+            "savings": 0
+          },
+          {
+            "date": "2027-02-16",
+            "balance": 7360000,
+            "income": 0,
+            "bills": 0,
+            "savings": 0
+          },
+          {
+            "date": "2027-02-17",
+            "balance": 7360000,
+            "income": 0,
+            "bills": 0,
+            "savings": 0
+          },
+          {
+            "date": "2027-02-18",
+            "balance": 7360000,
+            "income": 0,
+            "bills": 0,
+            "savings": 0
+          }
+        ],
+        "low": {
+          "date": "2026-12-29",
+          "balance": -340000,
+          "income": 0,
+          "bills": 0,
+          "savings": 250000
+        },
+        "shortfall": "2026-12-26",
+        "wait": 12,
+        "waitLow": 10000,
+        "limit": 10000,
+        "end": 7360000
+      }
+    },
+    {
+      "horizon": 60,
+      "delay": 7,
+      "reserve": 50000,
+      "expected": {
+        "opening": 2110000,
+        "points": [
+          {
+            "date": "2026-12-20",
+            "balance": 1760000,
+            "income": 0,
+            "bills": 0,
+            "savings": 0
+          },
+          {
+            "date": "2026-12-21",
+            "balance": 1760000,
+            "income": 0,
+            "bills": 0,
+            "savings": 0
+          },
+          {
+            "date": "2026-12-22",
+            "balance": 1560000,
+            "income": 0,
+            "bills": 200000,
+            "savings": 0
+          },
+          {
+            "date": "2026-12-23",
+            "balance": 360000,
+            "income": 0,
+            "bills": 1200000,
+            "savings": 0
+          },
+          {
+            "date": "2026-12-24",
+            "balance": 360000,
+            "income": 0,
+            "bills": 0,
+            "savings": 0
+          },
+          {
+            "date": "2026-12-25",
+            "balance": 360000,
+            "income": 0,
+            "bills": 0,
+            "savings": 0
+          },
+          {
+            "date": "2026-12-26",
+            "balance": -90000,
+            "income": 0,
+            "bills": 450000,
+            "savings": 0
+          },
+          {
+            "date": "2026-12-27",
+            "balance": -90000,
+            "income": 0,
+            "bills": 0,
+            "savings": 0
+          },
+          {
+            "date": "2026-12-28",
+            "balance": -90000,
+            "income": 0,
+            "bills": 0,
+            "savings": 0
+          },
+          {
+            "date": "2026-12-29",
+            "balance": -340000,
+            "income": 0,
+            "bills": 0,
+            "savings": 250000
+          },
+          {
+            "date": "2026-12-30",
+            "balance": -340000,
+            "income": 0,
+            "bills": 0,
+            "savings": 0
+          },
+          {
+            "date": "2026-12-31",
+            "balance": -340000,
+            "income": 0,
+            "bills": 0,
+            "savings": 0
+          },
+          {
+            "date": "2027-01-01",
+            "balance": -340000,
+            "income": 0,
+            "bills": 0,
+            "savings": 0
+          },
+          {
+            "date": "2027-01-02",
+            "balance": -340000,
+            "income": 0,
+            "bills": 0,
+            "savings": 0
+          },
+          {
+            "date": "2027-01-03",
+            "balance": -340000,
+            "income": 0,
+            "bills": 0,
+            "savings": 0
+          },
+          {
+            "date": "2027-01-04",
+            "balance": -340000,
+            "income": 0,
+            "bills": 0,
+            "savings": 0
+          },
+          {
+            "date": "2027-01-05",
+            "balance": -340000,
+            "income": 0,
+            "bills": 0,
+            "savings": 0
+          },
+          {
+            "date": "2027-01-06",
+            "balance": -340000,
+            "income": 0,
+            "bills": 0,
+            "savings": 0
+          },
+          {
+            "date": "2027-01-07",
+            "balance": -340000,
+            "income": 0,
+            "bills": 0,
+            "savings": 0
+          },
+          {
+            "date": "2027-01-08",
+            "balance": 4460000,
+            "income": 4800000,
+            "bills": 0,
+            "savings": 0
+          },
+          {
+            "date": "2027-01-09",
+            "balance": 4460000,
+            "income": 0,
+            "bills": 0,
+            "savings": 0
+          },
+          {
+            "date": "2027-01-10",
+            "balance": 4460000,
+            "income": 0,
+            "bills": 0,
+            "savings": 0
+          },
+          {
+            "date": "2027-01-11",
+            "balance": 4460000,
+            "income": 0,
+            "bills": 0,
+            "savings": 0
+          },
+          {
+            "date": "2027-01-12",
+            "balance": 4460000,
+            "income": 0,
+            "bills": 0,
+            "savings": 0
+          },
+          {
+            "date": "2027-01-13",
+            "balance": 4460000,
+            "income": 0,
+            "bills": 0,
+            "savings": 0
+          },
+          {
+            "date": "2027-01-14",
+            "balance": 4460000,
+            "income": 0,
+            "bills": 0,
+            "savings": 0
+          },
+          {
+            "date": "2027-01-15",
+            "balance": 4460000,
+            "income": 0,
+            "bills": 0,
+            "savings": 0
+          },
+          {
+            "date": "2027-01-16",
+            "balance": 4460000,
+            "income": 0,
+            "bills": 0,
+            "savings": 0
+          },
+          {
+            "date": "2027-01-17",
+            "balance": 4460000,
+            "income": 0,
+            "bills": 0,
+            "savings": 0
+          },
+          {
+            "date": "2027-01-18",
+            "balance": 4460000,
+            "income": 0,
+            "bills": 0,
+            "savings": 0
+          },
+          {
+            "date": "2027-01-19",
+            "balance": 4460000,
+            "income": 0,
+            "bills": 0,
+            "savings": 0
+          },
+          {
+            "date": "2027-01-20",
+            "balance": 4460000,
+            "income": 0,
+            "bills": 0,
+            "savings": 0
+          },
+          {
+            "date": "2027-01-21",
+            "balance": 4460000,
+            "income": 0,
+            "bills": 0,
+            "savings": 0
+          },
+          {
+            "date": "2027-01-22",
+            "balance": 4460000,
+            "income": 0,
+            "bills": 0,
+            "savings": 0
+          },
+          {
+            "date": "2027-01-23",
+            "balance": 3260000,
+            "income": 0,
+            "bills": 1200000,
+            "savings": 0
+          },
+          {
+            "date": "2027-01-24",
+            "balance": 3260000,
+            "income": 0,
+            "bills": 0,
+            "savings": 0
+          },
+          {
+            "date": "2027-01-25",
+            "balance": 3260000,
+            "income": 0,
+            "bills": 0,
+            "savings": 0
+          },
+          {
+            "date": "2027-01-26",
+            "balance": 2810000,
+            "income": 0,
+            "bills": 450000,
+            "savings": 0
+          },
+          {
+            "date": "2027-01-27",
+            "balance": 2810000,
+            "income": 0,
+            "bills": 0,
+            "savings": 0
+          },
+          {
+            "date": "2027-01-28",
+            "balance": 2810000,
+            "income": 0,
+            "bills": 0,
+            "savings": 0
+          },
+          {
+            "date": "2027-01-29",
+            "balance": 2560000,
+            "income": 0,
+            "bills": 0,
+            "savings": 250000
+          },
+          {
+            "date": "2027-01-30",
+            "balance": 2560000,
+            "income": 0,
+            "bills": 0,
+            "savings": 0
+          },
+          {
+            "date": "2027-01-31",
+            "balance": 2560000,
+            "income": 0,
+            "bills": 0,
+            "savings": 0
+          },
+          {
+            "date": "2027-02-01",
+            "balance": 2560000,
+            "income": 0,
+            "bills": 0,
+            "savings": 0
+          },
+          {
+            "date": "2027-02-02",
+            "balance": 2560000,
+            "income": 0,
+            "bills": 0,
+            "savings": 0
+          },
+          {
+            "date": "2027-02-03",
+            "balance": 2560000,
+            "income": 0,
+            "bills": 0,
+            "savings": 0
+          },
+          {
+            "date": "2027-02-04",
+            "balance": 2560000,
+            "income": 0,
+            "bills": 0,
+            "savings": 0
+          },
+          {
+            "date": "2027-02-05",
+            "balance": 2560000,
+            "income": 0,
+            "bills": 0,
+            "savings": 0
+          },
+          {
+            "date": "2027-02-06",
+            "balance": 2560000,
+            "income": 0,
+            "bills": 0,
+            "savings": 0
+          },
+          {
+            "date": "2027-02-07",
+            "balance": 2560000,
+            "income": 0,
+            "bills": 0,
+            "savings": 0
+          },
+          {
+            "date": "2027-02-08",
+            "balance": 7360000,
+            "income": 4800000,
+            "bills": 0,
+            "savings": 0
+          },
+          {
+            "date": "2027-02-09",
+            "balance": 7360000,
+            "income": 0,
+            "bills": 0,
+            "savings": 0
+          },
+          {
+            "date": "2027-02-10",
+            "balance": 7360000,
+            "income": 0,
+            "bills": 0,
+            "savings": 0
+          },
+          {
+            "date": "2027-02-11",
+            "balance": 7360000,
+            "income": 0,
+            "bills": 0,
+            "savings": 0
+          },
+          {
+            "date": "2027-02-12",
+            "balance": 7360000,
+            "income": 0,
+            "bills": 0,
+            "savings": 0
+          },
+          {
+            "date": "2027-02-13",
+            "balance": 7360000,
+            "income": 0,
+            "bills": 0,
+            "savings": 0
+          },
+          {
+            "date": "2027-02-14",
+            "balance": 7360000,
+            "income": 0,
+            "bills": 0,
+            "savings": 0
+          },
+          {
+            "date": "2027-02-15",
+            "balance": 7360000,
+            "income": 0,
+            "bills": 0,
+            "savings": 0
+          },
+          {
+            "date": "2027-02-16",
+            "balance": 7360000,
+            "income": 0,
+            "bills": 0,
+            "savings": 0
+          },
+          {
+            "date": "2027-02-17",
+            "balance": 7360000,
+            "income": 0,
+            "bills": 0,
+            "savings": 0
+          },
+          {
+            "date": "2027-02-18",
+            "balance": 7360000,
+            "income": 0,
+            "bills": 0,
+            "savings": 0
+          }
+        ],
+        "low": {
+          "date": "2026-12-29",
+          "balance": -340000,
+          "income": 0,
+          "bills": 0,
+          "savings": 250000
+        },
+        "shortfall": "2026-12-26",
+        "wait": -1,
+        "waitLow": null,
+        "limit": 0,
+        "end": 7360000
+      }
+    }
+  ]
+}

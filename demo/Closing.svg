@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+<rect width="1600" height="900" fill="#0C3935"/>
+<g font-family="DejaVu Sans" fill="#F6F9F3">
+<text x="96" y="105" font-size="29" font-weight="bold" fill="#B3F7CA" letter-spacing="5">NEMOPULSE    /    UNDER THE HOOD</text>
+<text x="94" y="240" font-weight="bold" font-size="68">The decision happens on your phone.</text>
+<rect x="96" y="326" rx="29" width="1408" height="286" fill="#F3F6F2"/>
+<g fill="#103A37" font-size="30">
+<text x="142" y="393" font-size="22" fill="#006D53" letter-spacing="3">01   /   CAPTURE</text>
+<text x="142" y="457" font-weight="bold">Voice, image or PDF</text>
+<text x="142" y="512" font-size="25">Vosk, ML Kit, PDFBox</text>
+<text x="142" y="552" font-size="25">Review before saving</text>
+<text x="607" y="393" font-size="22" fill="#006D53" letter-spacing="3">02   /   STORE</text>
+<text x="607" y="457" font-weight="bold">Encrypted ledger</text>
+<text x="607" y="512" font-size="25">AsyncStorage for data</text>
+<text x="607" y="552" font-size="25">SecureStore for the key</text>
+<text x="1070" y="393" font-size="22" fill="#006D53" letter-spacing="3">03   /   DECIDE</text>
+<text x="1070" y="457" font-weight="bold">Local forecast</text>
+<text x="1070" y="512" font-size="25">30 or 60 days</text>
+<text x="1070" y="552" font-size="25">Buy, wait or skip</text>
+<path d="M488 464 h56 l-15 -15 m15 15 -15 15 M935 464 h56 l-15 -15 m15 15 -15 15" fill="none" stroke="#006D53" stroke-width="5" stroke-linejoin="round"/>
+</g>
+<path d="M800 613 v70" stroke="#B3F7CA" stroke-dasharray="8 8" stroke-width="3"/>
+<text x="800" text-anchor="middle" y="747" font-weight="bold" font-size="33" fill="#B3F7CA">Optional encrypted backup</text>
+<text x="800" text-anchor="middle" y="802" font-size="26">FastAPI  /  SQLite or PostgreSQL  /  The sync code stays with you</text>
+</g></svg>
